@@ -19,3 +19,39 @@ Data preprocessing and labeling were fully automated to ensure consistency.
 ---
 
 ## Project Structure
+
+---
+
+## Methodology
+1. Exploratory Data Analysis (EDA)
+2. Rule-based label generation
+3. Text preprocessing (tokenization, lemmatization)
+4. Feature extraction (TF-IDF, Word2Vec)
+5. Dimensionality reduction (LSA)
+6. Classification using Linear SVM
+7. Experimental evaluation (E0–E5)
+
+---
+
+## Reproducibility
+All experiments are fully reproducible. The complete preprocessing, modeling, and evaluation pipeline is implemented in the provided Jupyter Notebook.
+
+To reproduce:
+1. Clone the repository
+2. Install dependencies
+3. Run `DM_Project_Final.ipynb` 
+
+---
+
+## Results
+Multiple experimental configurations were evaluated against the baseline model. Performance was assessed using accuracy, classification reports, and confusion matrices.
+
+
+---
+
+## Author
+Mehreen Raheel - mraheel.bsds23seecs@seecs.edu.pk
+Nameer Ahmed - nahmed.bsds23seecs@seecs.edu.pk
+Course: Data Mining  
+Year: 2025
+
